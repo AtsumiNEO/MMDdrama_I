@@ -53,7 +53,7 @@ nav {
   width: 100%;
   display: flex;
   justify-content: center; /* 横中央 */
-  gap: 60px;               /* 間隔 */
+  gap: 30px;               /* 間隔 */
 }
 
 nav a {
@@ -62,7 +62,7 @@ nav a {
   font-size: 19px;
   font-weight: bold;
   background: rgb(235, 235, 235);
-  padding: 8px 15px;
+  padding: 5px 15px;
   border-radius: 5px;
 }
 
