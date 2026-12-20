@@ -163,3 +163,18 @@ h6 {
   font-size: 50px;
   font-weight: bold;
 }
+
+.data-table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid black;
+  padding: 8px 15px;
+}
+
+.data-table th {
+  background-color: #e0e0e0;
+}
